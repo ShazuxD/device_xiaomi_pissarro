@@ -18,13 +18,7 @@
     "remote": "github"
   },
   {
-    "repository": "pissarro-dev/kernel_xiaomi_pissarro",
-    "target_path": "kernel/xiaomi/pissarro",
-    "branch": "lineage-20",
-    "remote": "github"
-  },
-  {
-    "repository": "pissarro-dev/vendor_xiaomi_pissarro",
+    "repository": "shazuxd/vendor_xiaomi_pissarro",
     "target_path": "vendor/xiaomi/pissarro",
     "branch": "thirteen",
     "remote": "github"

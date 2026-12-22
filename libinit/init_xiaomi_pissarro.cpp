@@ -16,7 +16,7 @@ static const variant_info_t pissarroin_info = {
     .brand = "Xiaomi",
     .device = "pissarroin",
     .model = "Xiaomi 11i",
-    .build_fingerprint = "Xiaomi/pissarroin/pissarroin:12/SP1A.210812.016/V816.0.2.0.TKTMIXM:user/release-keys",
+    .build_fingerprint = "Xiaomi/pissarroin/pissarroin:12/SP1A.210812.016/V816.0.10.0.TKTINXM:user/release-keys",
 };
 
 static const variant_info_t pissarroinpro_info = {
@@ -26,7 +26,7 @@ static const variant_info_t pissarroinpro_info = {
     .brand = "Xiaomi",
     .device = "pissarroinpro",
     .model = "Xiaomi 11i HyperCharge",
-    .build_fingerprint = "Xiaomi/pissarroinpro/pissarroinpro:12/SP1A.210812.016/V816.0.2.0.TKTMIXM:user/release-keys",
+    .build_fingerprint = "Xiaomi/pissarroinpro/pissarroinpro:12/SP1A.210812.016/V816.0.10.0.TKTINXM:user/release-keys",
 };
 
 static const variant_info_t pissarro_info = {

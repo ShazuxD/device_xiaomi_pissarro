@@ -16,7 +16,12 @@ typedef struct variant_info {
 
     std::string brand;
     std::string device;
+    std::string name;
+    std::string manufacturer;
     std::string model;
+    std::string marketname;
+    std::string cert;
+    std::string board;
     std::string build_fingerprint;
 } variant_info_t;
 

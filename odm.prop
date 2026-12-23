@@ -1,0 +1,2 @@
+# SKU properties
+import /odm/etc/prop/sku_${ro.boot.product.hardware.sku}.prop

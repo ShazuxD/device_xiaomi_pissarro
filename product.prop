@@ -1,0 +1,5 @@
+# Fallback for unknown SKUs
+ro.product.marketname=Redmi Note 11 Pro+ 5G
+
+# SKU properties
+import /product/etc/prop/sku_${ro.boot.product.hardware.sku}.prop

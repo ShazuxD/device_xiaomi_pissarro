@@ -1,0 +1,9 @@
+# Generated from stock V816.0.18.0 props
+ro.product.odm.brand=Xiaomi
+ro.product.odm.device=pissarroin
+ro.product.odm.manufacturer=Xiaomi
+ro.product.odm.model=21091116I
+ro.product.odm.name=pissarroin
+ro.product.odm.marketname=Xiaomi 11i
+ro.product.odm.cert=21091116I
+ro.odm.build.fingerprint=Xiaomi/pissarroin/pissarroin:12/SP1A.210812.016/V816.0.18.0.TKTMIXM:user/release-keys

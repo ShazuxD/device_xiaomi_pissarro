@@ -1,0 +1,9 @@
+# Generated from stock V816.0.18.0 props
+ro.product.vendor.brand=Redmi
+ro.product.vendor.device=pissarropro
+ro.product.vendor.manufacturer=Xiaomi
+ro.product.vendor.model=21091116UG
+ro.product.vendor.name=pissarropro_global
+ro.product.vendor.marketname=Redmi Note 11 Pro+ 5G
+ro.product.vendor.cert=21091116UG
+ro.vendor.build.fingerprint=Redmi/pissarropro_global/pissarropro:12/SP1A.210812.016/V816.0.18.0.TKTMIXM:user/release-keys
